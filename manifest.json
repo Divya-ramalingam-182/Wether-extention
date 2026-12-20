@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Weather Dress Reminder",
+  "version": "1.0",
+  "description": "Hourly reminder on what to wear based on weather",
+  "permissions": ["alarms", "notifications", "storage"],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_icon": "icon.png" },
+  "icons": { "128": "icon.png" }
+}
