@@ -69,4 +69,4 @@ Edit the values at the top of `background.js`, then reload the extension:
 
 ## Author
 
-Your Name
+Divya Ramalingam
